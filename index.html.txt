@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>NEGEN – Nowa Energia dla Ziemi</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #f0f8ff; padding: 40px; }
+    h1 { color: #006600; }
+    #counter { font-size: 2em; color: #ff4500; }
+  </style>
+</head>
+<body>
+  <h1>NEGEN – Czysta Energia Bez Emisji</h1>
+  <p>Generator NEGEN wytwarza energię bez paliw i bez emisji.</p>
+  <p>Zaoszczędzono już: <span id="counter">0</span> ton CO₂</p>
+  <p>Kontakt: <a href="mailto:ecomaisonvert@gmail.com">ecomaisonvert@gmail.com</a></p>
+  <script>
+    setInterval(() => {
+      document.getElementById("counter").textContent = Math.floor((Date.now() - 1700000000000) / 1000000);
+    }, 1000);
+  </script>
+</body>
+</html>
